@@ -1,6 +1,6 @@
 # Autopost
 
-> **⚠️ Disclaimer:** This is an old archived project that was previously in production. It is not my most polished code, but it worked at the time. The code is provided "as-is" for educational and archival purposes and may require non-trivial modifications before it is suitable for your use. A rewrite of this project with better architecture will be considered in the future.
+> **⚠️ Disclaimer:** This is an old archived project from 2023 that was previously in production. It is not my most polished code, but it worked at the time. The code is provided "as-is" for educational and archival purposes and may require non-trivial modifications before it is suitable for your use. A rewrite of this project with better architecture will be considered in the future.
 
 ## Overview
 
